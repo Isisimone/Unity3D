@@ -78,7 +78,10 @@ Menú → Tutorial → Gameplay → Game Over / Victory → Menú
 ---
 
 ## 📸 Gameplay
-_(Añade aquí imágenes o GIF del juego)_
+<img width="440" height="309" alt="Captura de pantalla 2026-05-26 130633" src="https://github.com/user-attachments/assets/d7131177-7953-4ce0-a5f7-71c2f63f7a43" />
+
+<img width="437" height="303" alt="Captura de pantalla 2026-05-26 130716" src="https://github.com/user-attachments/assets/c893ba07-0e7a-4a12-aa3d-9851dbe83b6f" />
+
 
 ---
 
